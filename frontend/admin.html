@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <h1 class="logo">Booking Service</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="admin.html" class="active">Admin</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="admin-section" id="loginSection">
+      <h1>Admin Login</h1>
+      <form id="loginForm" class="login-form">
+        <div class="form-group">
+          <label for="adminPassword">Password *</label>
+          <input type="password" id="adminPassword" name="password" required>
+        </div>
+        <div id="loginError" class="error-message" style="display: none;"></div>
+        <button type="submit" class="btn btn-primary">Login</button>
+      </form>
+    </section>
+
+    <section class="admin-section" id="dashboardSection" style="display: none;">
+      <div class="admin-header">
+        <h1>Booking Dashboard</h1>
+        <button id="logoutBtn" class="btn btn-secondary">Logout</button>
+      </div>
+
+      <div class="filters">
+        <label for="sortBy">Sort by:</label>
+        <select id="sortBy">
+          <option value="date">Date (Newest)</option>
+          <option value="service">Service</option>
+          <option value="status">Status</option>
+        </select>
+      </div>
+
+      <div id="bookingsContainer" class="bookings-container">
+        <div class="loading">Loading bookings...</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 Booking Service. All rights reserved.</p>
+  </footer>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

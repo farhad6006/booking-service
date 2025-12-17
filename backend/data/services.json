@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Web Development",
+    "description": "Build modern and responsive websites",
+    "price": 500,
+    "duration": "2-3 weeks"
+  },
+  {
+    "id": 2,
+    "name": "Mobile App Development",
+    "description": "Create iOS and Android applications",
+    "price": 800,
+    "duration": "4-6 weeks"
+  },
+  {
+    "id": 3,
+    "name": "UI/UX Design",
+    "description": "Design beautiful user interfaces and experiences",
+    "price": 400,
+    "duration": "1-2 weeks"
+  },
+  {
+    "id": 4,
+    "name": "Cloud Deployment",
+    "description": "Deploy and manage applications on cloud platforms",
+    "price": 300,
+    "duration": "1 week"
+  },
+  {
+    "id": 5,
+    "name": "Database Design",
+    "description": "Design and optimize database systems",
+    "price": 350,
+    "duration": "1-2 weeks"
+  },
+  {
+    "id": 6,
+    "name": "API Development",
+    "description": "Build RESTful APIs for your applications",
+    "price": 450,
+    "duration": "2 weeks"
+  }
+]
